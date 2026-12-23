@@ -4,6 +4,8 @@ Cut long Moroccan Darija recordings into clips under 30 seconds, each with its o
 
 You give it an audio and its full transcript. It uses Meta's MMS forced-alignment model to find when each word is spoken, then cuts the audio between words. We used it to turn 14 hours of Darija Wikipedia articles read aloud into 2,295 clips.
 
+**Blog post:** [how it works, step by step](https://anasmtk.dev/posts/darija-forced-alignment/) · **Examples in the browser:** [CTC Aligner](https://anasmtk.dev/tools/ctc-aligner/)
+
 ## Install
 
 ```bash
