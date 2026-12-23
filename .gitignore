@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Aligner output
+ctc_forced_aligner/output_splits/
+ctc_forced_aligner/dataset_splits/
+ctc_forced_aligner/darija_clips/
+ctc_forced_aligner/out/
